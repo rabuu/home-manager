@@ -30,6 +30,7 @@
     poppler-utils
     hyperfine
     ausweisapp
+    claude-code
     (config.lib.nixGL.wrap foliate)
   ];
 
