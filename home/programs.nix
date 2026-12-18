@@ -5,6 +5,7 @@
     eza
     fd
     ripgrep
+    dua
     tree-sitter
     nodejs
     rustup
@@ -12,6 +13,9 @@
     fastfetch
     onefetch
     tokei
+    typst
+    tinymist
+    typstyle
     libreoffice
     gimp
     inkscape
